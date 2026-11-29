@@ -1,0 +1,33 @@
+/* =========================================================
+   Seção: Contato
+   ========================================================= */
+.contact { padding-top: 96px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 56px; }
+.contact-info { flex: 1 1 320px; display: flex; flex-direction: column; gap: 18px; }
+.socials { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; font-size: 15px; }
+.socials a { display: flex; gap: 12px; align-items: center; }
+
+/* Formulário (controlado por js/modules/contact-form.js) */
+.contact-form { flex: 1 1 420px; padding: 32px; border-radius: 24px; display: flex; flex-direction: column; gap: 18px; }
+.contact-form:hover { translate: none; }
+.row { display: flex; flex-wrap: wrap; gap: 16px; }
+.row label { flex: 1 1 180px; }
+.contact-form label { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); }
+.contact-form input, .contact-form textarea {
+  padding: 14px 16px; border-radius: 12px;
+  background: var(--bg); border: 1px solid var(--border-2);
+  color: var(--text); font-size: 15px;
+}
+.contact-form textarea { resize: vertical; }
+
+/* Campo anti-spam: escondido de pessoas, visível para robôs */
+.contact-form .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+.form-status { margin: 0; display: flex; gap: 10px; align-items: center; justify-content: center; font-size: 14px; color: var(--accent); }
+.form-status[hidden] { display: none; }
+.form-status.is-error { color: #FF8A7A; }
+.ok { animation: pop .4s cubic-bezier(.2, .7, .2, 1.4) both; }
+.ok path { stroke-dasharray: 40; animation: draw .7s .1s ease-out both; }
+
+@media (max-width: 640px) {
+  .contact-form { padding: 22px; }
+}

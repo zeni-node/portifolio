@@ -1,0 +1,9 @@
+/* =========================================================
+   Card
+   ========================================================= */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: translate .35s var(--ease), border-color .35s;
+}
+.card:hover { translate: 0 -6px; border-color: #3A3A42; }

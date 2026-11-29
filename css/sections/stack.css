@@ -1,0 +1,23 @@
+/* =========================================================
+   Seção: Stack
+   ========================================================= */
+.stack-section { position: relative; overflow: hidden; }
+.stack-section .section-inner { position: relative; }
+
+/* Formas decorativas */
+.shapes { position: absolute; inset: 0; pointer-events: none; }
+.shape { position: absolute; }
+.ring { right: 6%; top: 60%; width: 120px; height: 120px; border-radius: 50%; border: 1.5px solid var(--accent); opacity: .5; }
+.square { left: 4%; top: 70%; width: 70px; height: 70px; border: 1.5px solid var(--accent-2); border-radius: 14px; opacity: .5; }
+.plus { left: 48%; top: 85%; font: 300 64px var(--font-mono); color: #3F3F47; }
+.braces { right: 30%; top: 95%; font: 400 40px var(--font-mono); color: #3F3F47; }
+
+/* Cards de tecnologia */
+.stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.tech { padding: 24px; border-radius: 18px; display: flex; flex-direction: column; gap: 18px; }
+.tech-top { display: flex; justify-content: space-between; align-items: center; }
+.tech-name { font-family: var(--font-head); font-size: 22px; font-weight: 600; }
+.tech-area { font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); }
+.tech-label { font-size: 13px; color: var(--muted-2); }
+.track { height: 4px; border-radius: 4px; background: #1F1F24; overflow: hidden; }
+.bar { height: 4px; border-radius: 4px; background: var(--accent); transform-origin: 0 50%; }

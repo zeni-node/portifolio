@@ -1,0 +1,15 @@
+/* =========================================================
+   Cursor personalizado (controlado por js/modules/cursor.js)
+   ========================================================= */
+.cursor {
+  position: fixed; left: 0; top: 0;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid var(--text);
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0;
+  mix-blend-mode: difference;
+  transition: transform .18s var(--ease), opacity .3s;
+}
+@media (hover: none) { .cursor { display: none; } }

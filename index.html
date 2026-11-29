@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dev. Geraldo</title>
+  <meta name="description" content="Portfólio de Geraldo: desenvolvedor web e desktop com React, Rust, JavaScript e CSS.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">&lt;Geraldo/&gt;</a>
+      <div class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#stack">Stack</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato" class="btn btn-outline btn-sm mag">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <div class="hero-wrap">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="dots"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+
+      <section id="inicio" class="hero container">
+        <div class="hero-text">
+          <div class="w badge"><span class="dot"></span>Disponível para projetos</div>
+          <h1 class="hero-title">
+            <span class="w" style="animation-delay:.1s">Olá,</span>
+            <span class="w" style="animation-delay:.18s">eu</span>
+            <span class="w" style="animation-delay:.26s">sou</span>
+            <span class="w accent" style="animation-delay:.34s">Geraldo.</span><br>
+            <span class="muted">
+              <span class="w" style="animation-delay:.45s">Desenvolvedor</span>
+              <span class="w" style="animation-delay:.52s">que</span>
+              <span class="w" style="animation-delay:.59s">constrói</span>
+              <span class="w" style="animation-delay:.66s">para</span>
+              <span class="w" style="animation-delay:.73s">web</span>
+              <span class="w" style="animation-delay:.8s">e</span>
+              <span class="w" style="animation-delay:.87s">desktop.</span>
+            </span>
+          </h1>
+          <p class="w lead" style="animation-delay:1s">Bora construir juntos?</p>
+          <div class="w hero-cta" style="animation-delay:1.1s">
+            <a href="#projetos" class="btn btn-primary mag">Ver projetos →</a>
+            <a href="#contato" class="btn btn-outline mag">Fale comigo</a>
+          </div>
+        </div>
+
+        <div class="cube-stage" aria-hidden="true">
+          <div class="cube-scroll">
+            <div class="cube">
+              <div class="face f-front">React</div>
+              <div class="face f-right">Rust</div>
+              <div class="face f-back">JS</div>
+              <div class="face f-left">CSS</div>
+              <div class="face f-top">Node</div>
+              <div class="face f-bottom">&lt;/&gt;</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <div class="container about">
+        <div class="about-side">
+          <span class="eyebrow">01 — Sobre</span>
+          <div class="code-card card rv-side" aria-hidden="true">
+            <div class="code-bar">
+              <span class="win red"></span><span class="win yellow"></span><span class="win green"></span>
+              <span class="code-file">sobre-mim.js</span>
+            </div>
+<pre class="code"><span class="kw">const</span> dev = {
+  nome: <span class="str">"Geraldo"</span>,
+  stack: [<span class="str">"Rust"</span>, <span class="str">"React"</span>,
+          <span class="str">"JS"</span>, <span class="str">"CSS"</span>],
+  foco: <span class="str">"web + desktop"</span>,
+  aprendendo: <span class="bool">true</span>,
+};
+
+<span class="comment">// bora construir algo?</span></pre>
+          </div>
+        </div>
+
+        <div class="about-main">
+          <h2 class="h2 fill-text">Código limpo, interfaces rápidas e apps que funcionam.</h2>
+          <p class="body">Sou o Geraldo, desenvolvedor focado em criar soluções para a web e para o desktop. Comecei a programar pela curiosidade de entender como as coisas funcionam por trás da tela, e hoje transformo essa curiosidade em projetos reais: de sites com visual moderno e responsivo a aplicativos para Windows feitos com Rust e React.</p>
+          <p class="body">Gosto de resolver problemas práticos, como automatizar tarefas, organizar informações e deixar a experiência de quem usa mais simples e rápida. Também me interesso pelo que acontece fora do navegador: servidores, redes e hospedagem. Estou sempre aprendendo algo novo e buscando oportunidades para colaborar em projetos, freelas e equipes onde eu possa crescer e entregar resultado.</p>
+          <h3 class="h3">Conhecimentos</h3>
+          <div class="skills">
+            <div class="skill card rv"><strong>Interfaces responsivas</strong><span>Layouts que funcionam no celular e no desktop.</span></div>
+            <div class="skill card rv"><strong>Apps desktop</strong><span>Programas para Windows com Rust + React.</span></div>
+            <div class="skill card rv"><strong>Componentização</strong><span>Código React organizado e reutilizável.</span></div>
+            <div class="skill card rv"><strong>UI moderna</strong><span>Temas escuros, tipografia e animações sutis.</span></div>
+            <div class="skill card rv"><strong>Integração com APIs</strong><span>Consumo de dados e formulários.</span></div>
+            <div class="skill card rv"><strong>Servidores</strong><span>Configuração de rede, portas e hospedagem.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section stack-section">
+      <div class="shapes" aria-hidden="true">
+        <div class="shape ring float-1"></div>
+        <div class="shape square float-2"></div>
+        <div class="shape plus float-1">+</div>
+        <div class="shape braces float-2">{ }</div>
+      </div>
+      <div class="container section-inner">
+        <div class="section-head rv">
+          <span class="eyebrow">02 — Stack</span>
+          <h2 class="h2">Ferramentas que eu uso</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="tech card rv">
+            <div class="tech-top"><span class="tech-name">React</span><span class="tech-area">Front-end</span></div>
+            <div class="track"><div class="bar" style="width:80%"></div></div>
+            <span class="tech-label">Componentes, hooks e estado</span>
+          </div>
+          <div class="tech card rv">
+            <div class="tech-top"><span class="tech-name">JavaScript</span><span class="tech-area">Linguagem</span></div>
+            <div class="track"><div class="bar" style="width:80%"></div></div>
+            <span class="tech-label">ES6+, DOM e APIs</span>
+          </div>
+          <div class="tech card rv">
+            <div class="tech-top"><span class="tech-name">CSS</span><span class="tech-area">Estilo</span></div>
+            <div class="track"><div class="bar" style="width:75%"></div></div>
+            <span class="tech-label">Flexbox, Grid e responsivo</span>
+          </div>
+          <div class="tech card rv">
+            <div class="tech-top"><span class="tech-name">Rust</span><span class="tech-area">Linguagem</span></div>
+            <div class="track"><div class="bar" style="width:55%"></div></div>
+            <span class="tech-label">Apps desktop e performance</span>
+          </div>
+          <div class="tech card rv">
+            <div class="tech-top"><span class="tech-name">Node.js</span><span class="tech-area">Back-end</span></div>
+            <div class="track"><div class="bar" style="width:60%"></div></div>
+            <span class="tech-label">Scripts, npm e servidores</span>
+          </div>
+          <div class="tech card rv">
+            <div class="tech-top"><span class="tech-name">Git</span><span class="tech-area">Ferramenta</span></div>
+            <div class="track"><div class="bar" style="width:65%"></div></div>
+            <span class="tech-label">Versionamento e GitHub</span>
+          </div>
+          <div class="tech card rv">
+            <div class="tech-top"><span class="tech-name">Electron</span><span class="tech-area">Desktop</span></div>
+            <div class="track"><div class="bar" style="width:80%"></div></div>
+            <span class="tech-label">Apps desktop com HTML, CSS e JS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="container section-inner">
+        <div class="projects-head">
+          <div class="section-head rv">
+            <span class="eyebrow">03 — Projetos</span>
+            <h2 class="h2">Trabalhos selecionados</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar projetos">
+            <button type="button" class="filter is-active" data-filter="Todos" aria-pressed="true">Todos</button>
+            <button type="button" class="filter" data-filter="Web" aria-pressed="false">Web</button>
+            <button type="button" class="filter" data-filter="Desktop" aria-pressed="false">Desktop</button>
+          </div>
+        </div>
+
+        <div class="projects">
+
+          <article class="project card rv-3d" data-cat="Desktop">
+            <!-- Troque o placeholder por: <img src="img/barbearia.jpg" alt="Site de Barbearia"> -->
+            <div class="project-img"><img src="img/image.png" alt="Site de Barbearia"></div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>File Server</h3>
+                <span class="tech-area">Aplicação Desktop</span>
+              </div>
+              <p>Sistema de compartilhamento de arquvos na rede local.</p>
+              <div class="tags">
+                <span>React</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Eletron</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/zeni-node/file-serve">Ver projeto ↗</a>
+                <!-- <a href="#" class="muted-link">Código ↗</a> -->
+              </div>
+            </div>
+          </article>   
+          
+          <article class="project card rv-3d" data-cat="Web">
+            <!-- Troque o placeholder por: <img src="img/barbearia.jpg" alt="Site de Barbearia"> -->
+            <div class="project-img">SEM FOTO</div>
+            <div class="project-body">
+              <div class="project-top"><h3>Em breve</h3><span class="tech-area"></span></div>
+              <p></p>
+              <div class="tags">
+                
+              </div>
+              <div class="project-links">
+
+              </div>
+            </div>
+          </article>
+                   
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container contact">
+        <div class="contact-info rv">
+          <span class="eyebrow">04 — Contato</span>
+          <h2 class="h2 h2-lg">Vamos construir algo juntos?</h2>
+          <p class="body">Mande uma mensagem com sua ideia ou proposta. Respondo o mais rápido possível.</p>
+          <div class="socials">
+            <a href="mailto:geraldocoelho929@gmail.com">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              geraldocoelho929@gmail.com
+            </a>
+            <a href="https://github.com/zeni-node" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2m12 4v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.7 11.7 0 0 0-6.2 0C6.6 2.8 5.6 3.1 5.6 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              GitHub — zeni-node
+            </a>
+            <a href="https://www.linkedin.com/in/geraldo-coelho-732568359/" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+              LinkedIn — Geraldo Coelho
+            </a>
+          </div>
+        </div>
+
+        <!-- As mensagens são enviadas pelo FormSubmit (formsubmit.co) para o e-mail abaixo.
+             Deixe data-endpoint="" para voltar ao modo demonstração (não envia nada). -->
+        <form class="contact-form card rv" id="contact-form"
+              data-endpoint="https://formsubmit.co/ajax/geraldocoelho929@gmail.com">
+          <!-- Configurações do FormSubmit (invisíveis para o visitante) -->
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <!-- Armadilha anti-spam: pessoas não veem este campo, robôs preenchem -->
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="row">
+            <label>Nome<input required type="text" name="nome" placeholder="Seu nome" autocomplete="name"></label>
+            <label>E-mail<input required type="email" name="email" placeholder="voce@email.com" autocomplete="email"></label>
+          </div>
+          <label>Assunto<input type="text" name="assunto" placeholder="Proposta, freelance, dúvida…"></label>
+          <label>Mensagem<textarea required name="mensagem" rows="5" placeholder="Conte um pouco sobre o projeto"></textarea></label>
+          <button type="submit" class="btn btn-primary btn-block mag">Enviar mensagem</button>
+          <p class="form-status" role="status" aria-live="polite" hidden>
+            <svg class="ok" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity="0.35"/><path d="m7 12.5 3.2 3.2L17 9"/></svg>
+            <span class="form-status-text">Mensagem enviada! Obrigado pelo contato.</span>
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Geraldo</span>
+      <span class="mono">Feito com HTML, CSS e JavaScript</span>
+    </div>
+  </footer>
+</body>
+</html>

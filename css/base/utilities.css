@@ -1,0 +1,7 @@
+/* =========================================================
+   Utilitários
+   ========================================================= */
+.container { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.accent { color: var(--accent); }
+.muted { color: var(--faint); }
+.mono { font-family: var(--font-mono); }

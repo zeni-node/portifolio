@@ -1,0 +1,29 @@
+/* =========================================================
+   Seção: Sobre
+   ========================================================= */
+.about { padding-top: 96px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 56px; }
+.about-side { flex: 1 1 280px; display: flex; flex-direction: column; gap: 16px; }
+.about-main { flex: 2 1 480px; display: flex; flex-direction: column; gap: 20px; }
+
+/* Janela de código */
+.code-card { width: 100%; max-width: 380px; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); }
+.code-bar { display: flex; gap: 8px; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--border); }
+.win { width: 11px; height: 11px; border-radius: 50%; }
+.red { background: #FF5F57; } .yellow { background: #FEBC2E; } .green { background: #28C840; }
+.code-file { margin-left: 10px; font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); }
+.code { margin: 0; padding: 22px 20px 26px; font-family: var(--font-mono); font-size: 14px; line-height: 1.9; color: var(--text-2); white-space: pre-wrap; }
+.kw { color: var(--accent-2); } .str { color: var(--accent); } .bool { color: #FF8A3D; } .comment { color: var(--muted-2); }
+
+/* Título que "preenche" ao rolar */
+.fill-text {
+  background: linear-gradient(var(--text), var(--text)) 0 0 / 100% 100% no-repeat, #3F3F47;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Conhecimentos */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.skill { padding: 16px 18px; border-radius: 14px; display: flex; flex-direction: column; gap: 4px; }
+.skill strong { font-weight: 600; font-size: 15px; }
+.skill span { font-size: 13px; color: var(--muted-2); line-height: 1.5; }

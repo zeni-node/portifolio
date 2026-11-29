@@ -1,0 +1,27 @@
+/* =========================================================
+   Variáveis (tokens de design)
+   Troque a cor de destaque em --accent
+   ========================================================= */
+:root {
+  /* Cores */
+  --accent: #C6F45A;
+  --accent-2: #7C8CFF;
+  --bg: #0A0A0B;
+  --surface: #111113;
+  --surface-2: #161619;
+  --border: #1C1C20;
+  --border-2: #2A2A30;
+  --text: #EDEDED;
+  --text-2: #C9C9CF;
+  --muted: #A1A1A8;
+  --muted-2: #8B8B93;
+  --faint: #6B6B73;
+
+  /* Fontes */
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-head: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Movimento */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

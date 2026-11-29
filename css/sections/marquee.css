@@ -1,0 +1,14 @@
+/* =========================================================
+   Faixa de texto (marquee)
+   ========================================================= */
+.marquee {
+  overflow: hidden;
+  padding: 56px 0;
+  border-top: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 4px;
+  font-family: var(--font-head); font-weight: 700;
+  font-size: clamp(56px, 9vw, 136px);
+  letter-spacing: -0.04em; line-height: 1;
+  white-space: nowrap;
+}
+.outline { color: transparent; -webkit-text-stroke: 1.5px #3F3F47; }

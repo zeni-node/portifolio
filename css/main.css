@@ -1,0 +1,31 @@
+/* =========================================================
+   Portfólio — ponto de entrada dos estilos
+   A ordem importa: base → componentes → layout → seções → animações
+   ========================================================= */
+
+/* Base */
+@import url("base/variables.css");
+@import url("base/reset.css");
+@import url("base/typography.css");
+@import url("base/utilities.css");
+
+/* Componentes reutilizáveis */
+@import url("components/buttons.css");
+@import url("components/card.css");
+@import url("components/cursor.css");
+
+/* Layout */
+@import url("layout/header.css");
+@import url("layout/section.css");
+@import url("layout/footer.css");
+
+/* Seções (na ordem em que aparecem na página) */
+@import url("sections/hero.css");
+@import url("sections/marquee.css");
+@import url("sections/about.css");
+@import url("sections/stack.css");
+@import url("sections/projects.css");
+@import url("sections/contact.css");
+
+/* Animações (por último, para sobrescrever quando preciso) */
+@import url("animations.css");
