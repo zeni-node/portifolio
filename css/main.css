@@ -12,7 +12,6 @@
 /* Componentes reutilizáveis */
 @import url("components/buttons.css");
 @import url("components/card.css");
-@import url("components/cursor.css");
 
 /* Layout */
 @import url("layout/header.css");

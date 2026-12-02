@@ -13,8 +13,6 @@
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <div class="cursor" aria-hidden="true"></div>
-
   <header class="header">
     <nav class="nav container">
       <a href="#inicio" class="logo">&lt;Geraldo/&gt;</a>
@@ -81,11 +79,12 @@
       <div class="container about">
         <div class="about-side">
           <span class="eyebrow">01 — Sobre</span>
-          <div class="code-card card rv-side" aria-hidden="true">
-            <div class="code-bar">
-              <span class="win red"></span><span class="win yellow"></span><span class="win green"></span>
-              <span class="code-file">sobre-mim.js</span>
-            </div>
+          <div class="tilt rv-side" data-tilt>
+            <div class="code-card card" data-typewriter aria-hidden="true">
+              <div class="code-bar">
+                <span class="win red"></span><span class="win yellow"></span><span class="win green"></span>
+                <span class="code-file">sobre-mim.js</span>
+              </div>
 <pre class="code"><span class="kw">const</span> dev = {
   nome: <span class="str">"Geraldo"</span>,
   stack: [<span class="str">"Rust"</span>, <span class="str">"React"</span>,
@@ -94,7 +93,15 @@
   aprendendo: <span class="bool">true</span>,
 };
 
-<span class="comment">// bora construir algo?</span></pre>
+<span class="comment">// bora construir algo?</span>
+console.<span class="fn">log</span>(<span class="str">`Olá! Sou ${dev.nome}`</span>);</pre>
+              <div class="code-console">
+                <span class="console-title">terminal</span>
+<pre class="console-out"><span class="prompt">$</span> <span data-cmd>node sobre-mim.js</span>
+<span class="console-result" data-output>Olá! Sou Geraldo</span>
+<span class="prompt">$</span> </pre>
+              </div>
+            </div>
           </div>
         </div>
 

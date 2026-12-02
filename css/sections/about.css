@@ -12,7 +12,26 @@
 .red { background: #FF5F57; } .yellow { background: #FEBC2E; } .green { background: #28C840; }
 .code-file { margin-left: 10px; font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); }
 .code { margin: 0; padding: 22px 20px 26px; font-family: var(--font-mono); font-size: 14px; line-height: 1.9; color: var(--text-2); white-space: pre-wrap; }
-.kw { color: var(--accent-2); } .str { color: var(--accent); } .bool { color: #FF8A3D; } .comment { color: var(--muted-2); }
+.kw { color: var(--accent-2); } .str { color: var(--accent); } .bool { color: #FF8A3D; } .fn { color: #5CD0FF; } .comment { color: var(--muted-2); }
+
+/* Terminal abaixo do código */
+.code-console { border-top: 1px solid var(--border); background: var(--bg); padding: 12px 20px 16px; }
+.console-title { display: block; margin-bottom: 6px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+.console-out { margin: 0; font-family: var(--font-mono); font-size: 13px; line-height: 1.8; color: var(--text-2); white-space: pre-wrap; }
+.prompt { color: var(--accent); }
+.console-result { color: var(--text); }
+
+/* Cursor de digitação (js/modules/typewriter.js) */
+.caret {
+  display: inline-block; width: .55em; height: 1.15em; margin-left: 1px;
+  vertical-align: text-bottom; background: var(--accent);
+  animation: blink 1s steps(1) infinite;
+}
+
+/* Inclinação ao passar o mouse (js/modules/tilt.js) */
+.tilt { width: 100%; max-width: 380px; }
+.tilt > .code-card { transition: transform .3s var(--ease), border-color .35s; will-change: transform; }
+.tilt > .card:hover { translate: none; }
 
 /* Título que "preenche" ao rolar */
 .fill-text {
